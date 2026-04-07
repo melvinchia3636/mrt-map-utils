@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.0 (1782750 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <way id="1087807036" visible="true" version="3" changeset="141045093" timestamp="2023-09-10T02:10:22Z" user="cnvery" uid="3627342">
+  <nd ref="9702110240"/>
+  <nd ref="9702110241"/>
+  <nd ref="9702110242"/>
+  <nd ref="9702110243"/>
+  <nd ref="9702110244"/>
+  <nd ref="9702110245"/>
+  <nd ref="9966994361"/>
+  <tag k="electrified" v="rail"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="name" v="Ampang Line"/>
+  <tag k="name:en" v="Ampang Line"/>
+  <tag k="name:zh" v="安邦线"/>
+  <tag k="name:zh-Hans" v="安邦线"/>
+  <tag k="name:zh-Hant" v="安邦線"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="voltage" v="750"/>
+  <tag k="wikidata" v="Q474391"/>
+  <tag k="wikipedia" v="en:Ampang and Sri Petaling lines"/>
+ </way>
+</osm>

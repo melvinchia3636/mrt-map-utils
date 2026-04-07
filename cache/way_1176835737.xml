@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.0 (2668103 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <way id="1176835737" visible="true" version="1" changeset="136642587" timestamp="2023-05-28T03:54:31Z" user="Zh9567" uid="9940138">
+  <nd ref="10933314469"/>
+  <nd ref="9704514067"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="service" v="crossover"/>
+ </way>
+</osm>

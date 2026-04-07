@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "LTAIdentity-Medium";
+  src: url("/LTAIdentity-Medium.woff2") format("woff2"),
+    url("/LTAIdentity-Medium.woff") format("woff");
+}

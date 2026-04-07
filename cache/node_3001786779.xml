@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.0 (3352896 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="3001786779" visible="true" version="7" changeset="141491144" timestamp="2023-09-20T02:28:34Z" user="cnvery" uid="3627342" lat="3.1347854" lon="101.7466721">
+  <tag k="light_rail" v="yes"/>
+  <tag k="name" v="Pandan Indah"/>
+  <tag k="name:ms" v="Pandan Indah"/>
+  <tag k="name:zh" v="班登英达"/>
+  <tag k="name:zh-Hans" v="班登英达"/>
+  <tag k="name:zh-Hant" v="班登英達"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="AG15"/>
+  <tag k="wikidata" v="Q7130483"/>
+  <tag k="wikipedia" v="en:Pandan Indah LRT station"/>
+ </node>
+</osm>

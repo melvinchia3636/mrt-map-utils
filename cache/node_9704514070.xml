@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.0 (1653162 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="9704514070" visible="true" version="4" changeset="141603903" timestamp="2023-09-22T12:59:04Z" user="cnvery" uid="3627342" lat="3.1505103" lon="101.7601684">
+  <tag k="light_rail" v="yes"/>
+  <tag k="name" v="Ampang"/>
+  <tag k="name:en" v="Ampang"/>
+  <tag k="name:ms" v="Ampang"/>
+  <tag k="name:zh" v="安邦"/>
+  <tag k="name:zh-Hans" v="安邦"/>
+  <tag k="name:zh-Hant" v="安邦"/>
+  <tag k="public_transport" v="stop_position"/>
+  <tag k="railway" v="stop"/>
+  <tag k="ref" v="AG18"/>
+  <tag k="wikidata" v="Q4748041"/>
+  <tag k="wikipedia" v="en:Ampang LRT station"/>
+ </node>
+</osm>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.0 (2665346 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <way id="1056175561" visible="true" version="4" changeset="140405564" timestamp="2023-08-26T10:33:36Z" user="cnvery" uid="3627342">
+  <nd ref="9704840092"/>
+  <nd ref="9704840097"/>
+  <nd ref="9704840098"/>
+  <nd ref="9704840099"/>
+  <nd ref="9704840100"/>
+  <nd ref="9704840101"/>
+  <nd ref="9704840102"/>
+  <nd ref="9704840103"/>
+  <nd ref="9704840104"/>
+  <nd ref="9704840108"/>
+  <nd ref="9704840109"/>
+  <nd ref="9704840110"/>
+  <nd ref="9704840111"/>
+  <nd ref="9704840112"/>
+  <nd ref="9704840113"/>
+  <nd ref="9704840114"/>
+  <nd ref="9704840115"/>
+  <nd ref="9704840116"/>
+  <nd ref="9704878917"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="electrified" v="rail"/>
+  <tag k="frequency" v="0"/>
+  <tag k="gauge" v="1435"/>
+  <tag k="layer" v="2"/>
+  <tag k="name" v="Ampang and Sri Petaling Lines"/>
+  <tag k="name:en" v="Ampang and Sri Petaling Lines"/>
+  <tag k="name:zh" v="安邦线和大城堡线"/>
+  <tag k="name:zh-Hans" v="安邦线和大城堡线"/>
+  <tag k="name:zh-Hant" v="安邦線和大城堡線"/>
+  <tag k="railway" v="light_rail"/>
+  <tag k="voltage" v="750"/>
+  <tag k="wikidata" v="Q474391"/>
+  <tag k="wikipedia" v="en:Ampang and Sri Petaling lines"/>
+ </way>
+</osm>
